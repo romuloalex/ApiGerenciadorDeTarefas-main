@@ -1,0 +1,605 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: API Gerenciador de Tarefas
+meta:
+  id: wrk_b68e976998684c7ba7e7957a4452d43c
+  created: 1770028943105
+  modified: 1770028943105
+  description: ""
+collection:
+  - name: Users
+    meta:
+      id: fld_1b97beeaeb6246deb1899773453d16c1
+      created: 1770037461581
+      modified: 1770040204994
+      sortKey: -1770037461581
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}"
+        name: New Request
+        meta:
+          id: req_482f7fd4f79640c48c7b0d1743ae4260
+          created: 1770037809951
+          modified: 1770040229941
+          isPrivate: false
+          description: ""
+          sortKey: -1770037809951
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "wagner",
+              "email": "wagner@email.com",
+              "password": "1234567",
+              "role": "member"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}"
+        name: New Request
+        meta:
+          id: req_b9a3ff827afc4c559b9bd23105eb0128
+          created: 1770039106403
+          modified: 1770043097804
+          isPrivate: false
+          description: ""
+          sortKey: -1770039106403
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: users
+  - name: Sessions
+    meta:
+      id: fld_3e9c9757157a4317aa89240b54e1c271
+      created: 1770039549233
+      modified: 1770041616168
+      sortKey: -1770039549233
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}"
+        name: New Request
+        meta:
+          id: req_de02f41832d74fa1902ac19b1cf6c631
+          created: 1770039560535
+          modified: 1770046087473
+          isPrivate: false
+          description: ""
+          sortKey: -1770039560535
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "email": "romulo@email.com",
+              "password": "1234567"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: sessions
+  - name: Teams
+    meta:
+      id: fld_d8e81162823746f49659e803c8ed9fb2
+      created: 1770043713445
+      modified: 1770043801175
+      sortKey: -1770043713445
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}"
+        name: New Request
+        meta:
+          id: req_5783e04d589f4dacaf8e9ab96269abca
+          created: 1770043762433
+          modified: 1770043848199
+          isPrivate: false
+          description: ""
+          sortKey: -1770043762433
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Equipe Alpha",
+              "description": "Desenvolvimento de novas funcionalidades"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}/"
+        name: New Request
+        meta:
+          id: req_689ba5ecb29e45dfac96a9ddbb4708dd
+          created: 1770043888211
+          modified: 1770045857773
+          isPrivate: false
+          description: ""
+          sortKey: -1770043888211
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE
+          }}/9c8301db-7f6d-487b-8257-7a522bb42cd6"
+        name: New Request
+        meta:
+          id: req_f947d656f96745259c09c685d839a38e
+          created: 1770044063005
+          modified: 1770045964413
+          isPrivate: false
+          description: ""
+          sortKey: -1770044063005
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Equipe Alpha v2.1",
+              "description": "Descrição atualizada"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE
+          }}/8aaf9f29-640b-4d3d-8881-04dbd296b09f"
+        name: New Request
+        meta:
+          id: req_2d6d5e515e9741d8ad51e3e50f4811d2
+          created: 1770045767518
+          modified: 1770045891110
+          isPrivate: false
+          description: ""
+          sortKey: -1770045767518
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: teams
+  - name: Team Members
+    meta:
+      id: fld_67a52b8206c04cf092f7cc3ed60c1e78
+      created: 1770045998071
+      modified: 1770046334029
+      sortKey: -1770045998071
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}/"
+        name: New Request
+        meta:
+          id: req_a06bb6ea1e8d40a581ea7e3e73148f06
+          created: 1770046008560
+          modified: 1770050272890
+          isPrivate: false
+          description: ""
+          sortKey: -1770046008560
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "user_id": "0a8066f6-6c1f-4f93-94eb-47ec72df4c1b",
+              "team_id": "9c8301db-7f6d-487b-8257-7a522bb42cd6"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE
+          }}/ab09227f-b832-4bf3-81d2-745936b1f9bd/9c8301db-7f6d-487b-8257-7a522\
+          bb42cd6"
+        name: New Request
+        meta:
+          id: req_36a68a94c83346db93ae4f752b94befc
+          created: 1770046327239
+          modified: 1770046408553
+          isPrivate: false
+          description: ""
+          sortKey: -1770046327239
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: team-members
+  - name: Tasks
+    meta:
+      id: fld_26e675d74a124469b4d46c9b8e6b5aec
+      created: 1770046860237
+      modified: 1770046918300
+      sortKey: -1770046860237
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}"
+        name: New Request
+        meta:
+          id: req_fd555bd021f342d6a634504be7280bf6
+          created: 1770046873043
+          modified: 1770050295057
+          isPrivate: false
+          description: ""
+          sortKey: -1770046873043
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "title": "Implementar Login",
+              "description": "Usar JWT e Bcrypt",
+              "priority": "high",
+              "assigned_to": "0a8066f6-6c1f-4f93-94eb-47ec72df4c1b",
+              "team_id": "9c8301db-7f6d-487b-8257-7a522bb42cd6"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}/"
+        name: New Request
+        meta:
+          id: req_2255f9438a3f4ee78f305b6addcad167
+          created: 1770047117790
+          modified: 1770049247647
+          isPrivate: false
+          description: ""
+          sortKey: -1770047117790
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE
+          }}/7f97c0c8-9ed7-4043-a1af-ebb248dba11b"
+        name: New Request
+        meta:
+          id: req_a586f94d40f34f5888772343ff230ef5
+          created: 1770047511652
+          modified: 1770049040501
+          isPrivate: false
+          description: ""
+          sortKey: -1770047511652
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "priority": "medium",
+              "assigned_to": "ab09227f-b832-4bf3-81d2-745936b1f9bd",
+              "description": "Manter a descrição atual aqui"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDgxODUsImV4cCI6MTc3MDEzNDU4NSwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.lFBkq4bpgm---wH3I3Xitx2h8YhTe09ZnpLxlqq8838
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE
+          }}/7f97c0c8-9ed7-4043-a1af-ebb248dba11b"
+        name: New Request
+        meta:
+          id: req_5690fa4cb04d4e7196ee3d3d2c27e6cb
+          created: 1770049196949
+          modified: 1770049256384
+          isPrivate: false
+          description: ""
+          sortKey: -1770049196949
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: tasks
+  - name: Team Tasks
+    meta:
+      id: fld_b98ed7af72ff469393f79b1102c72ada
+      created: 1770049550612
+      modified: 1770050034370
+      sortKey: -1770049550612
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}/"
+        name: New Request
+        meta:
+          id: req_c1262a0a695648c39c94b6c51b00f18b
+          created: 1770049554885
+          modified: 1770049878894
+          isPrivate: false
+          description: ""
+          sortKey: -1770049554885
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: team-tasks
+  - name: Tasks History
+    meta:
+      id: fld_131dddd0254241f982711f7bd544121d
+      created: 1770049947543
+      modified: 1770050010985
+      sortKey: -1770049947543
+      description: ""
+    children:
+      - url: "{{ _[''][''].BASE_URL }}/{{ _[''][''][''].RESOURCE }}"
+        name: New Request
+        meta:
+          id: req_70975ffd3c454b24ad27911602749c9a
+          created: 1770049968618
+          modified: 1770050330219
+          isPrivate: false
+          description: ""
+          sortKey: -1770049968618
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "task_id": "5c9eb016-d33a-4511-b40b-fc45974a28e6",
+              "new_status": "in_progress"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NzAwNDE2MjIsImV4cCI6MTc3MDEyODAyMiwic3ViIjoiMGE4MDY2ZjYtNmMxZi00ZjkzLTk0ZWItNDdlYzcyZGY0YzFiIn0.kzDqsHoviaoDc9ZifkUOjaJk_lKot9YurB-CU9gtV_s
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        "":
+          "":
+            RESOURCE: task-history
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_86d3348f7ae88c72da2be9925347e6ff8566ad76
+    created: 1770028943113
+    modified: 1770028943113
+environments:
+  name: "Base "
+  meta:
+    id: env_86d3348f7ae88c72da2be9925347e6ff8566ad76
+    created: 1770028943110
+    modified: 1770029327857
+    isPrivate: false
+  subEnvironments:
+    - name: Dev
+      meta:
+        id: env_ebdbc1a5813b42d0a193b3adf972072c
+        created: 1770029218288
+        modified: 1770037904780
+        isPrivate: false
+        sortKey: 1770029218288
+      data:
+        "":
+          "":
+            BASE_URL: http://localhost:3333
+      color: "#00ff4c"
+    - name: Produção
+      meta:
+        id: env_aef7d0a66bec452699975525622017de
+        created: 1770029332092
+        modified: 1770037433212
+        isPrivate: false
+        sortKey: 1770029332092
+      color: "#48affe"
